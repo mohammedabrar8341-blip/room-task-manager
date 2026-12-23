@@ -1,0 +1,12 @@
+# Rust build files
+/target/
+
+# Frontend build files
+/frontend/node_modules/
+/frontend/dist/
+
+# Local databases
+*.db
+
+# Environment files
+.env
